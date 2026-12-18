@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "campaign-angle-finder": {
+      "commit": "ef4f226b02c81c7f6e1c48bf639478e7e7366d4a",
+      "computedHash": "c22818fa4345a8fba45970300f78de7bc057ce5991feddd9a0ef0982bbf06870",
+      "skillPath": "skills/eric-nowoslawski/campaign-angle-finder/SKILL.md",
+      "source": "clay-run/clay-skill-creator",
+      "sourceType": "github"
+    },
+    "clay-lead-gen-machine": {
+      "commit": "ef4f226b02c81c7f6e1c48bf639478e7e7366d4a",
+      "computedHash": "fb72c6d8c7622e2282df980245b35df6ccf3c2b95f5c86ef8fef8d631f192352",
+      "skillPath": "skills/nate-herk/clay-lead-gen-machine/SKILL.md",
+      "source": "clay-run/clay-skill-creator",
+      "sourceType": "github"
+    },
+    "customer-signal-generator": {
+      "commit": "ef4f226b02c81c7f6e1c48bf639478e7e7366d4a",
+      "computedHash": "df034240ac1539845589b5e842d0d8b1fcaec3cbab518b4cf3596679c66b8d5d",
+      "skillPath": "skills/alex-lindahl/customer-signal-generator/SKILL.md",
+      "source": "clay-run/clay-skill-creator",
+      "sourceType": "github"
+    },
+    "icp-outbound-campaign": {
+      "commit": "ef4f226b02c81c7f6e1c48bf639478e7e7366d4a",
+      "computedHash": "7e68231e73c1757fb2981ca65c0a66242ec28489ca1716ca14471b55add1a40a",
+      "skillPath": "skills/tanvi-reddy/icp-outbound-campaign/SKILL.md",
+      "source": "clay-run/clay-skill-creator",
+      "sourceType": "github"
+    },
+    "icp-sequencer-workflow": {
+      "commit": "ef4f226b02c81c7f6e1c48bf639478e7e7366d4a",
+      "computedHash": "6cf1fb5c4f802613e24da40b5e6b28cc7849da92da0d5cee080d9cb643baaedd",
+      "skillPath": "skills/dane-williams/icp-sequencer-workflow/SKILL.md",
+      "source": "clay-run/clay-skill-creator",
+      "sourceType": "github"
+    },
+    "specificity-rewrite": {
+      "commit": "ef4f226b02c81c7f6e1c48bf639478e7e7366d4a",
+      "computedHash": "b62fedfafd00d26d3b07dd014a8fe0c7c773a87b7eab555d607577a298ba3c4b",
+      "skillPath": "skills/eric-nowoslawski/specificity-rewrite/SKILL.md",
+      "source": "clay-run/clay-skill-creator",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
