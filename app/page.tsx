@@ -56,7 +56,7 @@ const FEATURES = [
             { d: 'MON', jobs: [{ t: 'AC Tune-up\nRivera', c: 'bg-ice/20 text-ice' }, { t: 'Heater\nJohnson', c: 'bg-amber-400/20 text-amber-300' }] },
             { d: 'TUE', jobs: [{ t: 'PM Visit\n3 stops', c: 'bg-green-400/20 text-green-300' }] },
             { d: 'WED', jobs: [{ t: 'Install\nChen', c: 'bg-ice/20 text-ice' }, { t: 'Inspect\nLopez', c: 'bg-ice/20 text-ice' }] },
-            { d: 'THU', jobs: [{ t: '🚨 Emergency\nSmith', c: 'bg-red-400/20 text-red-300 ring-1 ring-red-400' }, { t: 'PM Visit', c: 'bg-green-400/20 text-green-300' }] },
+            { d: 'THU', jobs: [{ t: '🚨 No heat\nSmith', c: 'bg-red-400/20 text-red-300 ring-1 ring-red-400' }, { t: 'PM Visit', c: 'bg-green-400/20 text-green-300' }] },
             { d: 'FRI', jobs: [{ t: 'Service\n4 jobs', c: 'bg-green-400/20 text-green-300' }] },
           ].map((day) => (
             <div key={day.d} className="space-y-1">
@@ -398,7 +398,7 @@ export default function LandingPage() {
 
       <section className="py-24" style={{ background: '#05091a' }}>
         <div className="max-w-2xl mx-auto px-6 text-center">
-          <h2 className="text-3xl font-display font-bold text-white">Stop running your business from a notepad.</h2>
+          <h2 className="text-3xl font-display font-bold text-white">Get your evenings back.</h2>
           <p className="mt-3 text-mist">
             Set up your pricing book, add your first client, and let the follow-up happen on its
             own.
