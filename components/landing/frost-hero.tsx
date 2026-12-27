@@ -319,7 +319,7 @@ export function FrostHero() {
             style={{ animationDelay: '0.6s' }}
           >
             {[
-              ['20 min', 'to fully set up'],
+              ['30 min', 'or less to set up'],
               ['$0', 'setup fee'],
               ['Any device', 'no install'],
             ].map(([num, label]) => (
@@ -401,7 +401,7 @@ export function FrostHero() {
 
       <p
         ref={hintRef}
-        className="relative text-center font-mono text-[10.5px] uppercase tracking-[0.1em] text-mist opacity-70 transition-opacity duration-500 pb-6"
+        className="relative text-center font-mono text-[10.5px] uppercase tracking-[0.1em] text-mist opacity-70 transition-opacity duration-500 pb-6 [@media(hover:none)]:hidden"
       >
         Move your cursor to clear the frost
       </p>
