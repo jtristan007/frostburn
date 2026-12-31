@@ -132,7 +132,11 @@ const FEATURES = [
   },
 ]
 
+// What Google shows for the homepage. Link previews on social and in messages
+// keep the title and description from app/layout.tsx.
 export const metadata: Metadata = {
+  title: 'HVAC Business Software for Small Shops | Frostburn',
+  description: `HVAC software with equipment history from $${TIER_PRICES.starter}/month and maintenance agreement tracking on Growth at $${TIER_PRICES.growth}/month. Start a ${TRIAL_PERIOD_DAYS}-day free trial.`,
   alternates: { canonical: '/' },
 }
 
