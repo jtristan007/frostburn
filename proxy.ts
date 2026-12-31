@@ -20,6 +20,7 @@ const publicPaths = [
   '/hvac-software-small-business',
   '/hvac-invoicing-software',
   '/pricing',
+  '/compare',
   '/templates',
   '/api/stripe/webhook',
   '/api/cron',

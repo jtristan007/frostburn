@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { CompetitorComparison, HVAC_FEATURES } from '@/components/landing/competitor-comparison'
+import { jobberQuote, PRICES_CHECKED } from '@/lib/competitor-prices'
 import { TIER_PRICES, TRIAL_PERIOD_DAYS } from '@/lib/stripe/plans'
 
 const TITLE = 'Jobber Alternative for Small HVAC Shops | Frostburn'
@@ -14,12 +15,6 @@ export const metadata: Metadata = {
   twitter: { title: TITLE, description: DESCRIPTION },
 }
 
-// Jobber list prices, monthly with no commitment, for the cheapest Jobber
-// setup that includes automated invoice follow-ups (Connect plan, plus $29
-// per extra user where that beats the next bundle). Source:
-// getjobber.com/pricing, checked Oct 19, 2026. Re-check before editing.
-const PRICES_CHECKED = 'October 19, 2026'
-
 export default function JobberAlternativePage() {
   return (
     <CompetitorComparison
@@ -27,11 +22,11 @@ export default function JobberAlternativePage() {
       heroIntro="Jobber is solid software for every kind of home service. Frostburn does one job: run a 1–5 tech HVAC company. Equipment history, maintenance agreements and invoices that chase themselves, at one flat price."
       priceIntro="Jobber prices by number of users, and automated invoice follow-ups start on its Connect plan. Frostburn includes automatic overdue reminders on every plan and charges one price for your whole team size."
       rows={[
-        { techs: '1 tech', competitor: 139, frostburn: TIER_PRICES.starter },
-        { techs: '3 techs', competitor: 197, frostburn: TIER_PRICES.starter },
-        { techs: '5 techs', competitor: 199, frostburn: TIER_PRICES.starter },
-        { techs: '10 techs', competitor: 299, frostburn: TIER_PRICES.growth },
-        { techs: '15 techs', competitor: 399, frostburn: TIER_PRICES.growth },
+        { techs: '1 tech', competitor: jobberQuote(1).price, frostburn: TIER_PRICES.starter },
+        { techs: '3 techs', competitor: jobberQuote(3).price, frostburn: TIER_PRICES.starter },
+        { techs: '5 techs', competitor: jobberQuote(5).price, frostburn: TIER_PRICES.starter },
+        { techs: '10 techs', competitor: jobberQuote(10).price, frostburn: TIER_PRICES.growth },
+        { techs: '15 techs', competitor: jobberQuote(15).price, frostburn: TIER_PRICES.growth },
       ]}
       priceNote={`Jobber prices are its published list prices for month-to-month billing on the Connect plan (the lowest Jobber plan with automated invoice follow-ups), including $29/month per additional user where that’s the cheaper option, per getjobber.com/pricing as of ${PRICES_CHECKED}. Jobber also offers lower prices with an annual commitment and temporary promotions; Frostburn has no annual commitment.`}
       features={HVAC_FEATURES}

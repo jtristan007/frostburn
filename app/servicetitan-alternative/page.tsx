@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { CompetitorComparison, HVAC_FEATURES } from '@/components/landing/competitor-comparison'
+import { PRICES_CHECKED } from '@/lib/competitor-prices'
 import { TIER_PRICES, TRIAL_PERIOD_DAYS } from '@/lib/stripe/plans'
 
 const TITLE = 'ServiceTitan Alternative for Small HVAC Shops | Frostburn'
@@ -14,28 +15,26 @@ export const metadata: Metadata = {
   twitter: { title: TITLE, description: DESCRIPTION },
 }
 
-// ServiceTitan does not publish prices: servicetitan.com/pricing lists three
-// packages (Starter, Essentials, The Works), says pricing is per technician,
-// and shows "Request Pricing" instead of amounts. Third-party estimates exist
-// but aren't ServiceTitan's numbers, so this page compares terms, not dollars.
-// Checked Oct 21, 2026. Re-check before editing.
-const PRICES_CHECKED = 'October 21, 2026'
-
+// ServiceTitan does not publish prices: servicetitan.com/pricing lists four
+// packages (Core, Demand AI, Field AI, MAX) with "Get Pricing" instead of
+// amounts, and says it covers contractors from four trucks up. Third-party
+// estimates aren't ServiceTitan's numbers, so this page compares terms, not
+// dollars. Re-check before editing.
 export default function ServiceTitanAlternativePage() {
   return (
     <CompetitorComparison
       competitor="ServiceTitan"
       heroIntro="ServiceTitan is a powerful platform for large service companies with dispatchers, call centers and payroll teams. Frostburn does one job: run a small HVAC company. Equipment history, maintenance agreements and invoices that chase themselves, at a flat price you can see before you talk to anyone."
-      priceIntro="ServiceTitan prices per technician and quotes through a sales demo. Frostburn publishes one flat monthly price for your team size, and you can start a free trial today."
+      priceIntro="ServiceTitan doesn’t publish prices and quotes each business through its sales team. Frostburn publishes one flat monthly price for your team size, and you can start a free trial today."
       priceFacts={[
         {
           label: 'Published pricing',
-          competitor: 'No. Each package says “Request Pricing”',
+          competitor: 'No. The pricing page says “Get Pricing”',
           frostburn: `Yes. $${TIER_PRICES.starter}/mo (1–5 techs), $${TIER_PRICES.growth}/mo (6–15), $${TIER_PRICES.pro}/mo (15+)`,
         },
         {
           label: 'How the price is set',
-          competitor: 'Per technician',
+          competitor: 'Quoted for your business',
           frostburn: 'Flat by team size, not per user',
         },
         {
@@ -49,7 +48,7 @@ export default function ServiceTitanAlternativePage() {
           frostburn: 'Month to month, no annual contract',
         },
       ]}
-      priceNote={`ServiceTitan details are from servicetitan.com/pricing as of ${PRICES_CHECKED}, which lists three packages (Starter, Essentials and The Works), describes its pricing as per technician, and does not publish amounts. Ask ServiceTitan for a quote for your team size to compare dollars directly.`}
+      priceNote={`ServiceTitan details are from servicetitan.com/pricing as of ${PRICES_CHECKED}, which lists four packages (Core, Demand AI, Field AI and MAX), says it serves contractors from four trucks up, and does not publish amounts. Ask ServiceTitan for a quote for your team size to compare dollars directly.`}
       features={HVAC_FEATURES}
       betterPick={[
         'Have dispatchers or a call center booking jobs for a large crew.',
@@ -79,7 +78,7 @@ export default function ServiceTitanAlternativePage() {
       faqs={[
         {
           q: 'How much does ServiceTitan cost compared to Frostburn?',
-          a: `ServiceTitan doesn’t publish its prices; it quotes per technician after a sales demo. Frostburn is a flat $${TIER_PRICES.starter}/month for 1–5 techs, $${TIER_PRICES.growth}/month for 6–15 techs and $${TIER_PRICES.pro}/month for 15+, with no per-user charges.`,
+          a: `ServiceTitan doesn’t publish its prices; it quotes each business through its sales team. Frostburn is a flat $${TIER_PRICES.starter}/month for 1–5 techs, $${TIER_PRICES.growth}/month for 6–15 techs and $${TIER_PRICES.pro}/month for 15+, with no per-user charges.`,
         },
         {
           q: 'Can I bring my customers over from ServiceTitan?',

@@ -128,6 +128,11 @@ export function TopicPage(p: TopicProps) {
               </p>
             </div>
             <PricingTiers tiers={TIERS} />
+            <p className="mt-8 text-center">
+              <Link href="/compare" className="font-semibold text-ice hover:underline">
+                Compare prices with Jobber and Housecall Pro →
+              </Link>
+            </p>
           </div>
         </section>
 

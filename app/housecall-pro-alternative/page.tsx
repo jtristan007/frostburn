@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { CompetitorComparison, HVAC_FEATURES } from '@/components/landing/competitor-comparison'
+import { housecallProQuote, PRICES_CHECKED } from '@/lib/competitor-prices'
 import { TIER_PRICES, TRIAL_PERIOD_DAYS } from '@/lib/stripe/plans'
 
 const TITLE = 'Housecall Pro Alternative for Small HVAC Shops | Frostburn'
@@ -14,13 +15,6 @@ export const metadata: Metadata = {
   twitter: { title: TITLE, description: DESCRIPTION },
 }
 
-// Housecall Pro list prices, monthly billing, cheapest plan that fits the
-// team size: Basic (1 user) $79, Essentials (5 users) $189, Max (8 users)
-// $329 + $35 per extra user. Basic/Essentials add-on user prices aren't
-// published, so 2-5 techs use Essentials. Source: housecallpro.com/pricing,
-// checked Oct 19, 2026. Re-check before editing.
-const PRICES_CHECKED = 'October 19, 2026'
-
 export default function HousecallProAlternativePage() {
   return (
     <CompetitorComparison
@@ -28,12 +22,12 @@ export default function HousecallProAlternativePage() {
       heroIntro="Housecall Pro is built for every home-service trade. Frostburn does one job: run a 1–5 tech HVAC company. Equipment history, maintenance agreements and invoices that chase themselves, at one flat price that doesn’t climb with every tech you hire."
       priceIntro="Housecall Pro bundles a set number of users into each plan and charges per extra user on Max, its only plan with recurring service plans. Frostburn charges one price for your whole team size, with automatic overdue reminders on every plan."
       rows={[
-        { techs: '1 tech', competitor: 79, frostburn: TIER_PRICES.starter },
-        { techs: '3 techs', competitor: 189, frostburn: TIER_PRICES.starter },
-        { techs: '5 techs', competitor: 189, frostburn: TIER_PRICES.starter },
-        { techs: '8 techs', competitor: 329, frostburn: TIER_PRICES.growth },
-        { techs: '10 techs', competitor: 399, frostburn: TIER_PRICES.growth },
-        { techs: '15 techs', competitor: 574, frostburn: TIER_PRICES.growth },
+        { techs: '1 tech', competitor: housecallProQuote(1).price, frostburn: TIER_PRICES.starter },
+        { techs: '3 techs', competitor: housecallProQuote(3).price, frostburn: TIER_PRICES.starter },
+        { techs: '5 techs', competitor: housecallProQuote(5).price, frostburn: TIER_PRICES.starter },
+        { techs: '8 techs', competitor: housecallProQuote(8).price, frostburn: TIER_PRICES.growth },
+        { techs: '10 techs', competitor: housecallProQuote(10).price, frostburn: TIER_PRICES.growth },
+        { techs: '15 techs', competitor: housecallProQuote(15).price, frostburn: TIER_PRICES.growth },
       ]}
       priceNote={`Housecall Pro prices are its published list prices for monthly billing on the cheapest plan that covers each team size: Basic (1 user), Essentials (5 users) and Max (8 users, plus $35/month per additional user), per housecallpro.com/pricing as of ${PRICES_CHECKED}. Housecall Pro doesn’t publish add-on user prices for Basic or Essentials, so 2–5 techs are shown on Essentials. Recurring service plans are on Housecall Pro’s Max plan; on Frostburn, maintenance agreements are on Growth ($${TIER_PRICES.growth}/month). Housecall Pro also offers lower prices with annual billing and introductory promotions; Frostburn has no annual commitment.`}
       features={HVAC_FEATURES}
