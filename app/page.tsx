@@ -3,6 +3,7 @@ import { Logo } from '@/components/logo'
 import { FrostHero } from '@/components/landing/frost-hero'
 import { PricingTiers } from '@/components/landing/pricing-tiers'
 import { TIERS } from '@/components/landing/tiers'
+import { PriceComparison } from '@/components/landing/price-comparison'
 import { MARKETING_LINKS } from '@/components/landing/marketing-chrome'
 import type { Metadata } from 'next'
 import { TRIAL_PERIOD_DAYS, TIER_PRICES, TIER_LABELS, type Tier } from '@/lib/stripe/plans'
@@ -384,6 +385,8 @@ export default function LandingPage() {
           ))}
         </div>
       </section>
+
+      <PriceComparison />
 
       <section id="pricing" className="max-w-6xl mx-auto px-6 py-24">
         <div className="text-center max-w-2xl mx-auto mb-14">

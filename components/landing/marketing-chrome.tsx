@@ -28,6 +28,7 @@ export function MarketingHeader() {
 
 export const MARKETING_LINKS = [
   { href: '/pricing', label: 'Pricing' },
+  { href: '/compare', label: 'Compare HVAC software prices' },
   { href: '/hvac-software-small-business', label: 'HVAC software for small business' },
   { href: '/hvac-invoicing-software', label: 'HVAC invoicing software' },
   { href: '/templates', label: 'Free HVAC templates' },

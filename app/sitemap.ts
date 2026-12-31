@@ -8,13 +8,14 @@ const SITE_URL = 'https://frostburn.io'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: SITE_URL, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 1 },
-    { url: `${SITE_URL}/jobber-alternative`, lastModified: '2026-10-20', changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${SITE_URL}/housecall-pro-alternative`, lastModified: '2026-10-20', changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${SITE_URL}/servicetitan-alternative`, lastModified: '2026-10-20', changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${SITE_URL}/fieldedge-alternative`, lastModified: '2026-10-21', changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${SITE_URL}/hvac-software-small-business`, lastModified: '2026-10-21', changeFrequency: 'monthly', priority: 0.9 },
-    { url: `${SITE_URL}/hvac-invoicing-software`, lastModified: '2026-11-13', changeFrequency: 'monthly', priority: 0.9 },
+    { url: SITE_URL, lastModified: '2026-12-31', changeFrequency: 'weekly', priority: 1 },
+    { url: `${SITE_URL}/compare`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/jobber-alternative`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/housecall-pro-alternative`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/servicetitan-alternative`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/fieldedge-alternative`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/hvac-software-small-business`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${SITE_URL}/hvac-invoicing-software`, lastModified: '2026-12-31', changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE_URL}/pricing`, lastModified: '2026-10-21', changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE_URL}/templates`, lastModified: '2026-11-13', changeFrequency: 'monthly', priority: 0.8 },
     ...TEMPLATES.map((t) => ({

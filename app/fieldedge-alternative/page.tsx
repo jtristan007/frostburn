@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { CompetitorComparison, HVAC_FEATURES } from '@/components/landing/competitor-comparison'
+import { PRICES_CHECKED } from '@/lib/competitor-prices'
 import { TIER_PRICES, TRIAL_PERIOD_DAYS } from '@/lib/stripe/plans'
 
 const TITLE = 'FieldEdge Alternative for Small HVAC Shops | Frostburn'
@@ -18,8 +19,7 @@ export const metadata: Metadata = {
 // (Select, Premier, Elite) with "Request Pricing" buttons, and its FAQ says
 // "FieldEdge does not offer a free trial" and refers to a "contract period".
 // Third-party estimates exist but aren't FieldEdge's numbers, so this page
-// compares terms, not dollars. Checked Oct 21, 2026. Re-check before editing.
-const PRICES_CHECKED = 'October 21, 2026'
+// compares terms, not dollars. Re-check before editing.
 
 export default function FieldEdgeAlternativePage() {
   return (
